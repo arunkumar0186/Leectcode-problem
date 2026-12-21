@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0290-word-pattern](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0290-word-pattern) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Stack
 |  |
@@ -22,4 +23,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/arunkumar0186/Leectcode-problem/tree/master/2104-sum-of-subarray-ranges) |
+## Hash Table
+|  |
+| ------- |
+| [0290-word-pattern](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0290-word-pattern) |
 <!---LeetCode Topics End-->
