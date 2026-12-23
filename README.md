@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0290-word-pattern](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0383-ransom-note) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0290-word-pattern](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0383-ransom-note) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
@@ -40,5 +42,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0383-ransom-note) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
