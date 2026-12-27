@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0383-ransom-note) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0319-bulb-switcher](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -65,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
