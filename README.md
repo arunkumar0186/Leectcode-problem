@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/arunkumar0186/Leectcode-problem/tree/master/2104-sum-of-subarray-ranges) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0383-ransom-note) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3894-traffic-signal-color) |
 ## Stack
@@ -32,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0290-word-pattern](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0383-ransom-note) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
@@ -45,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0383-ransom-note) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
