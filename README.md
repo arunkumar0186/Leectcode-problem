@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0290-word-pattern](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0383-ransom-note) |
+| [1796-second-largest-digit-in-a-string](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/arunkumar0186/Leectcode-problem/tree/master/0383-ransom-note) |
 | [1090-largest-values-from-labels](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1090-largest-values-from-labels) |
+| [1796-second-largest-digit-in-a-string](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
