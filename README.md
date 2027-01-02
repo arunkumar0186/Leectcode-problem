@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1090-largest-values-from-labels](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1090-largest-values-from-labels) |
+| [1953-maximum-number-of-weeks-for-which-you-can-work](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1953-maximum-number-of-weeks-for-which-you-can-work) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/arunkumar0186/Leectcode-problem/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/arunkumar0186/Leectcode-problem/tree/master/2104-sum-of-subarray-ranges) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1090-largest-values-from-labels](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1090-largest-values-from-labels) |
+| [1953-maximum-number-of-weeks-for-which-you-can-work](https://github.com/arunkumar0186/Leectcode-problem/tree/master/1953-maximum-number-of-weeks-for-which-you-can-work) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/arunkumar0186/Leectcode-problem/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
